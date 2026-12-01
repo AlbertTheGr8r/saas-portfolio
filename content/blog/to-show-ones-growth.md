@@ -54,4 +54,4 @@ For now, this article is where the old items stay archived. In the future, they 
 
 The archive is the record. The proof is the work that comes after.
 
-The first two articles — this one and *You Said* — are the proof. They’re a way of looking at things where, from my perspective, I am correct. Then again, growth is realizing that I am mistaken.
+The first two articles — this one and [*You Said*](/blog/you-said/) — are the proof. They’re a way of looking at things where, from my perspective, I am correct. Then again, growth is realizing that I am mistaken.
